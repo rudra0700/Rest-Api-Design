@@ -1,0 +1,122 @@
+[
+  {
+    "name": "iphone 14",
+    "price": 899,
+    "feature": true,
+    "company": "apple"
+  },
+  {
+    "name": "macbook air m2",
+    "price": 1199,
+    "feature": false,
+    "company": "apple"
+  },
+  {
+    "name": "ipad pro 11",
+    "price": 799,
+    "feature": true,
+    "company": "apple"
+  },
+  {
+    "name": "galaxy s23",
+    "price": 850,
+    "feature": true,
+    "company": "samsung"
+  },
+  {
+    "name": "galaxy tab s9",
+    "price": 720,
+    "feature": false,
+    "company": "samsung"
+  },
+  {
+    "name": "galaxy book 3",
+    "price": 990,
+    "feature": true,
+    "company": "samsung"
+  },
+  {
+    "name": "mi 13 pro",
+    "price": 650,
+    "feature": true,
+    "company": "mi"
+  },
+  {
+    "name": "redmi note 12",
+    "price": 299,
+    "feature": false,
+    "company": "mi"
+  },
+  {
+    "name": "mi pad 6",
+    "price": 399,
+    "feature": true,
+    "company": "mi"
+  },
+  {
+    "name": "dell xps 13",
+    "price": 1099,
+    "feature": true,
+    "company": "dell"
+  },
+  {
+    "name": "dell inspiron 15",
+    "price": 650,
+    "feature": false,
+    "company": "dell"
+  },
+  {
+    "name": "dell latitude 7420",
+    "price": 1250,
+    "feature": true,
+    "company": "dell"
+  },
+  {
+    "name": "iphone se 3",
+    "price": 429,
+    "feature": false,
+    "company": "apple"
+  },
+  {
+    "name": "mac mini m1",
+    "price": 699,
+    "feature": true,
+    "company": "apple"
+  },
+  {
+    "name": "galaxy z flip 5",
+    "price": 999,
+    "feature": true,
+    "company": "samsung"
+  },
+  {
+    "name": "galaxy a54",
+    "price": 449,
+    "feature": false,
+    "company": "samsung"
+  },
+  {
+    "name": "mi 11 lite",
+    "price": 349,
+    "feature": false,
+    "company": "mi"
+  },
+  {
+    "name": "redmi 10c",
+    "price": 199,
+    "feature": true,
+    "company": "mi"
+  },
+  {
+    "name": "dell alienware m15",
+    "price": 1799,
+    "feature": true,
+    "company": "dell"
+  },
+  {
+    "name": "dell vostro 14",
+    "price": 540,
+    "feature": false,
+    "company": "dell"
+  }
+]
