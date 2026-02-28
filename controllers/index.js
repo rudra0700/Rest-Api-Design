@@ -16,23 +16,22 @@ const getAllProducts = async (req, res) => {
 
   if (sort) {
     let sortFix = sort.replace(",", " ");
-    apiData = apiData.sort(sortFix)
+    apiData = apiData.sort(sortFix);
   }
-  
-  if (select){
+
+  if (select) {
     let selectFix = select.split(",").join(" ");
-    apiData = apiData.select(selectFix)
+    apiData = apiData.select(selectFix);
   }
 
   const page = Number(req.query.page) || 1;
   const limit = Number(req.query.limit) || 3;
 
-  const skip = (page - 1) * limit;
+  const skip = (page -1) * limit
   apiData = apiData.skip(skip).limit(limit)
 
-
   console.log(queryObject);
-  const data = await apiData
+  const data = await apiData;
   //   const data = await Product.find({company: "apple", name: "ipad pro 11"}); // should exactly match
   res.status(200).json({ data, total: data.length });
 };
